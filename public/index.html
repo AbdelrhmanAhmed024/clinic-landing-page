@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>د. أحمد سالم | عيادة الرعاية الصحية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <div class="logo">
+        <span class="logo-icon">⚕</span>
+        <span class="logo-text" data-ar="د. أحمد سالم" data-en="Dr. Ahmed Salem">د. أحمد سالم</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+        <li><a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a></li>
+        <li><a href="#about" data-ar="عن الدكتور" data-en="About">عن الدكتور</a></li>
+        <li><a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+        <li><a href="#booking" class="btn-nav" data-ar="احجز موعد" data-en="Book Appointment">احجز موعد</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="lang-btn" id="langToggle" onclick="toggleLang()">EN</button>
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="badge" data-ar="طبيب عام معتمد" data-en="Certified General Physician">طبيب عام معتمد</div>
+        <h1 data-ar="صحتك أولويتنا <br/><span>دائماً</span>" data-en="Your Health Is Our <br/><span>Priority</span>">صحتك أولويتنا <br/><span>دائماً</span></h1>
+        <p data-ar="نقدم لك رعاية طبية متكاملة بأعلى معايير الجودة والاحترافية. مع د. أحمد سالم، أنت في أيدٍ أمينة." data-en="We provide comprehensive medical care with the highest quality standards. With Dr. Ahmed Salem, you are in safe hands.">نقدم لك رعاية طبية متكاملة بأعلى معايير الجودة والاحترافية. مع د. أحمد سالم، أنت في أيدٍ أمينة.</p>
+        <div class="hero-btns">
+          <a href="#booking" class="btn-primary" data-ar="احجز موعدك الآن" data-en="Book Your Appointment">احجز موعدك الآن</a>
+          <a href="#about" class="btn-secondary" data-ar="تعرف علينا" data-en="Learn More">تعرف علينا</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">+15</span>
+            <span class="stat-label" data-ar="سنة خبرة" data-en="Years Experience">سنة خبرة</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">+5K</span>
+            <span class="stat-label" data-ar="مريض سعيد" data-en="Happy Patients">مريض سعيد</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">6</span>
+            <span class="stat-label" data-ar="أيام عمل" data-en="Working Days">أيام عمل</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="image-frame">
+          <img
+            src="images/doctor.jpg"
+            alt="د. أحمد سالم"
+            style="width:100%; height:100%; object-fit:cover; object-position:top center; display:block;"
+          />
+        </div>
+        <div class="floating-card card1">
+          <span>✅</span>
+          <span data-ar="متاح اليوم" data-en="Available Today">متاح اليوم</span>
+        </div>
+        <div class="floating-card card2">
+          <span>⭐</span>
+          <span>4.9 / 5</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-ar="خدماتنا" data-en="Our Services">خدماتنا</span>
+        <h2 data-ar="ماذا نقدم لك؟" data-en="What Do We Offer?">ماذا نقدم لك؟</h2>
+        <p data-ar="نوفر لك مجموعة شاملة من الخدمات الطبية بأحدث التقنيات" data-en="We provide a comprehensive range of medical services with the latest technologies">نوفر لك مجموعة شاملة من الخدمات الطبية بأحدث التقنيات</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🩺</div>
+          <h3 data-ar="الكشف العام" data-en="General Checkup">الكشف العام</h3>
+          <p data-ar="فحص شامل لتقييم صحتك العامة وتشخيص الأمراض المختلفة" data-en="Comprehensive examination to assess your general health and diagnose various diseases">فحص شامل لتقييم صحتك العامة وتشخيص الأمراض المختلفة</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💉</div>
+          <h3 data-ar="التطعيمات" data-en="Vaccinations">التطعيمات</h3>
+          <p data-ar="جميع أنواع التطعيمات للأطفال والبالغين وفق الجدول الزمني المعتمد" data-en="All types of vaccines for children and adults according to the approved schedule">جميع أنواع التطعيمات للأطفال والبالغين وفق الجدول الزمني المعتمد</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🩻</div>
+          <h3 data-ar="الأشعة والتحاليل" data-en="X-rays & Tests">الأشعة والتحاليل</h3>
+          <p data-ar="طلب وتفسير نتائج الأشعة والتحاليل المخبرية بدقة عالية" data-en="Requesting and interpreting X-ray and laboratory results with high accuracy">طلب وتفسير نتائج الأشعة والتحاليل المخبرية بدقة عالية</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💊</div>
+          <h3 data-ar="الأمراض المزمنة" data-en="Chronic Diseases">الأمراض المزمنة</h3>
+          <p data-ar="متابعة ومعالجة الأمراض المزمنة كالسكري وضغط الدم والقلب" data-en="Follow-up and treatment of chronic diseases such as diabetes, blood pressure and heart">متابعة ومعالجة الأمراض المزمنة كالسكري وضغط الدم والقلب</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🏥</div>
+          <h3 data-ar="الرعاية المنزلية" data-en="Home Care">الرعاية المنزلية</h3>
+          <p data-ar="زيارات طبية منزلية لمن لا يستطيعون التنقل براحة تامة" data-en="Home medical visits for those who cannot move around comfortably">زيارات طبية منزلية لمن لا يستطيعون التنقل براحة تامة</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📋</div>
+          <h3 data-ar="الاستشارة الطبية" data-en="Medical Consultation">الاستشارة الطبية</h3>
+          <p data-ar="استشارات طبية متخصصة لمساعدتك في اتخاذ القرار الصحيح" data-en="Specialized medical consultations to help you make the right decision">استشارات طبية متخصصة لمساعدتك في اتخاذ القرار الصحيح</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <div class="about-image">
+        <div class="about-img-frame">
+          <div class="doc-icon-lg">👨‍⚕️</div>
+        </div>
+        <div class="experience-badge">
+          <span class="exp-num">+15</span>
+          <span class="exp-text" data-ar="سنة خبرة" data-en="Years Experience">سنة خبرة</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="section-tag" data-ar="عن الدكتور" data-en="About Doctor">عن الدكتور</span>
+        <h2 data-ar="د. أحمد سالم" data-en="Dr. Ahmed Salem">د. أحمد سالم</h2>
+        <p class="about-title" data-ar="طبيب عام | بكالوريوس الطب والجراحة" data-en="General Physician | MBBS">طبيب عام | بكالوريوس الطب والجراحة</p>
+        <p data-ar="دكتور متخصص في الطب العام بخبرة تزيد عن 15 عامًا في تقديم الرعاية الصحية الشاملة للأسرة. يؤمن بأن العلاقة بين الطبيب والمريض تقوم على الثقة والاحترام المتبادل." data-en="A specialist in general medicine with over 15 years of experience providing comprehensive family healthcare. Believes that the doctor-patient relationship is built on trust and mutual respect.">دكتور متخصص في الطب العام بخبرة تزيد عن 15 عامًا في تقديم الرعاية الصحية الشاملة للأسرة. يؤمن بأن العلاقة بين الطبيب والمريض تقوم على الثقة والاحترام المتبادل.</p>
+        <div class="about-features">
+          <div class="feature">
+            <span class="feature-icon">✔</span>
+            <span data-ar="بكالوريوس الطب والجراحة - جامعة القاهرة" data-en="MBBS - Cairo University">بكالوريوس الطب والجراحة - جامعة القاهرة</span>
+          </div>
+          <div class="feature">
+            <span class="feature-icon">✔</span>
+            <span data-ar="عضو نقابة الأطباء المصريين" data-en="Member of Egyptian Medical Syndicate">عضو نقابة الأطباء المصريين</span>
+          </div>
+          <div class="feature">
+            <span class="feature-icon">✔</span>
+            <span data-ar="خبرة في الأمراض الداخلية والمزمنة" data-en="Experience in internal and chronic diseases">خبرة في الأمراض الداخلية والمزمنة</span>
+          </div>
+          <div class="feature">
+            <span class="feature-icon">✔</span>
+            <span data-ar="متاح 6 أيام في الأسبوع" data-en="Available 6 days a week">متاح 6 أيام في الأسبوع</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Section -->
+  <section class="booking" id="booking">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-ar="احجز الآن" data-en="Book Now">احجز الآن</span>
+        <h2 data-ar="احجز موعدك بسهولة" data-en="Book Your Appointment Easily">احجز موعدك بسهولة</h2>
+        <p data-ar="ملء النموذج وسنتواصل معك خلال ساعة لتأكيد الموعد" data-en="Fill the form and we will contact you within an hour to confirm the appointment">ملء النموذج وسنتواصل معك خلال ساعة لتأكيد الموعد</p>
+      </div>
+      <div class="booking-wrapper">
+        <div class="booking-info">
+          <div class="info-card">
+            <span class="info-icon">🕐</span>
+            <div>
+              <h4 data-ar="مواعيد العمل" data-en="Working Hours">مواعيد العمل</h4>
+              <p data-ar="السبت - الخميس: 9ص - 9م" data-en="Sat - Thu: 9AM - 9PM">السبت - الخميس: 9ص - 9م</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">📍</span>
+            <div>
+              <h4 data-ar="العنوان" data-en="Address">العنوان</h4>
+              <p data-ar="شارع التحرير، القاهرة، مصر" data-en="Tahrir Street, Cairo, Egypt">شارع التحرير، القاهرة، مصر</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">📞</span>
+            <div>
+              <h4 data-ar="الهاتف" data-en="Phone">الهاتف</h4>
+              <p dir="ltr">+20 100 000 0000</p>
+            </div>
+          </div>
+        </div>
+        <form class="booking-form" id="bookingForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label data-ar="الاسم الكامل *" data-en="Full Name *">الاسم الكامل *</label>
+              <input type="text" id="name" placeholder="" required />
+            </div>
+            <div class="form-group">
+              <label data-ar="رقم الهاتف *" data-en="Phone Number *">رقم الهاتف *</label>
+              <input type="tel" id="phone" placeholder="" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label data-ar="البريد الإلكتروني" data-en="Email Address">البريد الإلكتروني</label>
+              <input type="email" id="email" placeholder="" />
+            </div>
+            <div class="form-group">
+              <label data-ar="تاريخ الموعد *" data-en="Appointment Date *">تاريخ الموعد *</label>
+              <input type="date" id="date" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label data-ar="الوقت المفضل *" data-en="Preferred Time *">الوقت المفضل *</label>
+            <select id="time" required>
+              <option value="" data-ar="اختر الوقت" data-en="Select Time">اختر الوقت</option>
+              <option value="09:00">9:00 ص</option>
+              <option value="10:00">10:00 ص</option>
+              <option value="11:00">11:00 ص</option>
+              <option value="12:00">12:00 م</option>
+              <option value="14:00">2:00 م</option>
+              <option value="15:00">3:00 م</option>
+              <option value="16:00">4:00 م</option>
+              <option value="17:00">5:00 م</option>
+              <option value="18:00">6:00 م</option>
+              <option value="19:00">7:00 م</option>
+              <option value="20:00">8:00 م</option>
+              <option value="21:00">9:00 م</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label data-ar="سبب الزيارة (اختياري)" data-en="Reason for Visit (Optional)">سبب الزيارة (اختياري)</label>
+            <textarea id="message" rows="3" placeholder=""></textarea>
+          </div>
+          <button type="submit" class="btn-submit" id="submitBtn">
+            <span data-ar="احجز موعدي الآن" data-en="Book My Appointment">احجز موعدي الآن</span>
+          </button>
+          <div class="form-msg" id="formMsg"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container contact-inner">
+      <div class="section-header">
+        <span class="section-tag" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</span>
+        <h2 data-ar="نحن هنا لمساعدتك" data-en="We Are Here To Help">نحن هنا لمساعدتك</h2>
+      </div>
+      <div class="contact-cards">
+        <a href="tel:+201000000000" class="contact-card">
+          <div class="contact-icon">📞</div>
+          <h4 data-ar="اتصل بنا" data-en="Call Us">اتصل بنا</h4>
+          <p dir="ltr">+20 100 000 0000</p>
+        </a>
+        <a href="https://wa.me/201000000000" class="contact-card whatsapp">
+          <div class="contact-icon">💬</div>
+          <h4 data-ar="واتساب" data-en="WhatsApp">واتساب</h4>
+          <p data-ar="تحدث معنا الآن" data-en="Chat With Us Now">تحدث معنا الآن</p>
+        </a>
+        <a href="mailto:doctor@clinic.com" class="contact-card">
+          <div class="contact-icon">📧</div>
+          <h4 data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</h4>
+          <p>doctor@clinic.com</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span>⚕</span>
+        <span data-ar="عيادة د. أحمد سالم" data-en="Dr. Ahmed Salem Clinic">عيادة د. أحمد سالم</span>
+      </div>
+      <p data-ar="جميع الحقوق محفوظة © 2026" data-en="All Rights Reserved © 2026">جميع الحقوق محفوظة © 2026</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
